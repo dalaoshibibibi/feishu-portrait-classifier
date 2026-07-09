@@ -1,0 +1,13 @@
+# ============================================================
+# 依赖说明
+# ============================================================
+# 1) classify.py —— 纯 Python 标准库实现，零第三方依赖
+#    Python 3.8+ 即可直接运行，无需 pip install 任何包。
+#
+# 2) batch_write.py / export_records.py —— 需要飞书命令行工具 lark-cli
+#    （即飞书官方 @larksuite/cli，本项目的"必要插件"）
+#    - WorkBuddy 用户：已随客户端内置，无需额外安装
+#    - 独立使用：npm install -g @larksuite/cli
+#    脚本通过环境变量 LARK_CLI 或 --lark-cli 参数定位该命令，详见 README.md
+#
+# 因此本项目没有需要 pip 安装的 Python 依赖，requirements 留空亦可。
